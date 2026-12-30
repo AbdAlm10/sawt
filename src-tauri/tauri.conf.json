@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SAWT",
+  "version": "0.1.0",
+  "identifier": "app.sawt.desktop",
+  "build": {
+    "frontendDist": "../ui/dist",
+    "devUrl": "http://localhost:5317",
+    "beforeDevCommand": "",
+    "beforeBuildCommand": ""
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "resources": { "engine/": "engine/", "sample.wav": "sample.wav", "../THIRD_PARTY.md": "THIRD_PARTY.md" },
+    "shortDescription": "Local Arabic-first voice typing",
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser", "installerHooks": "./installer.nsh", "languages": ["Arabic", "English"], "displayLanguageSelector": false }
+    }
+  }
+}

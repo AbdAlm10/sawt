@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>SAWTTEST</title>
+<body style="font:20px sans-serif;padding:30px"><form onsubmit="submits++;event.preventDefault();show()"><input id="t" autofocus dir="auto" style="width:90%;font-size:22px"><button>Send</button></form>
+<script>let keys=0,submits=0;const show=()=>document.title=`SAWTTEST keys=${keys} submits=${submits} text=${t.value}`;
+addEventListener("keydown",e=>{if(!["Control","Alt","Shift"].includes(e.key)&&e.key!=="Unidentified"&&e.keyCode!==231)keys++;show()},true);t.oninput=show;onfocus=()=>t.focus()</script>

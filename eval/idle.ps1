@@ -1,0 +1,2 @@
+Add-Type 'using System; using System.Runtime.InteropServices; public static class I { [StructLayout(LayoutKind.Sequential)] public struct L { public uint cb; public uint t; } [DllImport("user32.dll")] static extern bool GetLastInputInfo(ref L i); public static double S() { var i = new L(); i.cb = 8; GetLastInputInfo(ref i); return (uint)(Environment.TickCount - (int)i.t) / 1000.0; } }'
+$t = [Diagnostics.Stopwatch]::StartNew(); while ([I]::S() -lt 15) { if ($t.Elapsed.TotalSeconds -gt 420) { 'busy'; exit 3 }; Start-Sleep 2 }

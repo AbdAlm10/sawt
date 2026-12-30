@@ -1,0 +1,10 @@
+.toolchain/
+.models/
+eval/clips/
+eval/*.json
+ui/node_modules/
+ui/dist/
+target/
+src-tauri/engine/
+src-tauri/gen/
+*.log
