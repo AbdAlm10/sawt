@@ -3,6 +3,7 @@ name = "sawt-core"
 description = "Portable heart of SAWT: audio, VAD, segmentation, text, models, engine client. No OS-specific code."
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }

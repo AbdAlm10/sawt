@@ -3,6 +3,7 @@ name = "sawt"
 description = "SAWT — local Arabic-first voice typing"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [features]
 # End-to-end tests only: SAWT_AUDIO_FILE replaces the microphone, SAWT_TRACE prints timings.
